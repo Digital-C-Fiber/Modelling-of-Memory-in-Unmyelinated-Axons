@@ -12,6 +12,8 @@ An efficient model to predict conduction velocity changes in unmyelinated axons,
 - plot.py contains some functions to plot the resulting latencies of the pre-defined stimulation protocols
 
 ## Citation:
-(for details see the CITATION.cff) If you refer to this project in an article, we would appreciate it if you cited the preprint:
-
-If you actively used the library to gain results in your publication, it might also make sense for you to cite the specific release via the Zenodo archive. On the right side, you will see an individual DOI listed for each version released since v1.0.0. Just pick the DOI matching your version. Alternatively, you can also cite all versions of this library.
+How to cite
+If you refer to the model or its underlying method, please cite the associated paper:
+DOI: 10.1113/JP290729
+If you use this software in your research, please also cite the specific software release you used. Each release has its own DOI in the [Zenodo archive] (https://zenodo.org/records/17182121). Please use the DOI for the version you used. If you need to cite the software generally rather than a particular release, you can use the archive’s concept DOI, which represents all versions.
+Citation metadata is also provided in CITATION.cff.
