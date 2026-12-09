@@ -13,7 +13,11 @@ An efficient model to predict conduction velocity changes in unmyelinated axons,
 
 ## Citation:
 How to cite
+
 If you refer to the model or its underlying method, please cite the associated paper:
+
 DOI: 10.1113/JP290729
-If you use this software in your research, please also cite the specific software release you used. Each release has its own DOI in the [Zenodo archive] (https://zenodo.org/records/17182121). Please use the DOI for the version you used. If you need to cite the software generally rather than a particular release, you can use the archive’s concept DOI, which represents all versions.
+
+If you use this software in your research, please also cite the specific software release you used. Each release has its own DOI in the Zenodo archive (https://zenodo.org/records/17182121). Please use the DOI for the version you used. If you need to cite the software generally rather than a particular release, you can use the archive’s concept DOI, which represents all versions.
+
 Citation metadata is also provided in CITATION.cff.
